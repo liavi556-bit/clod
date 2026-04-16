@@ -1,0 +1,74 @@
+⚡ QUICK START - DEPLOY IN 2 MINUTES
+
+שלב 1: עבור ל-Vercel
+https://vercel.com/dashboard
+
+שלב 2: בחר "Add New" → "Project"
+
+שלב 3: בחר אחד מהאפשרויות:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+אפשרות A: Import from GitHub (מומלץ!)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. קשר את GitHub שלך (אם לא חיבור)
+2. לחץ "Import Git Repository"
+3. בחר את ripoה של tohen-main
+4. בתיבת "Root Directory": השאר ריק (.)
+5. בתיבת "Build Command":
+   
+   cd frontend && npm install --legacy-peer-deps && npm install ajv@^8.12.0 && npm run build
+
+6. בתיבת "Output Directory":
+   
+   frontend/build
+
+7. לחץ "Deploy"
+
+⏳ חכה 2-5 דקות...
+🎉 Done! קבל את ה-URL
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+אפשרות B: Upload ישר (אם אין GitHub)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. בחר "Upload"
+2. העלה את תיקיית "build" (המחברת outputs/build)
+3. לחץ "Deploy"
+
+⏳ חכה 1 דקה...
+🎉 Done!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+אפשרות C: GitHub Pages (בחינם לחלוטין)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. עלה את הפרויקט ל-GitHub
+2. עבור ל-Settings → Pages
+3. בחר "main" branch
+4. בחר "/root"
+5. Save
+6. בחכה 1-2 דקות
+
+URL: https://YOUR_USERNAME.github.io/tohen-main/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ זהו! התוכנית שלך בחיים!
+
+כל קובץ מוכן:
+✓ HTML bundled
+✓ CSS minified
+✓ JavaScript optimized
+✓ Assets compressed
+✓ RTL support
+✓ PWA ready
+
+BUILD SIZE: ~4MB uncompressed, ~200KB gzipped
+
+אם יש שגיאה בבנייה:
+→ בדוק את ה-build command בדיוק כמו שרשום למעלה
+→ אל תשנה שום דבר
+
+שאלות? קרא את DEPLOYMENT_INSTRUCTIONS.md
+
